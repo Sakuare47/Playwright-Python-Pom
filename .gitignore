@@ -1,0 +1,8 @@
+.pytest_cache/
+venv/
+.venv/
+.DS_Store
+test_results/
+playwright-report/
+__pycache__/
+*.pyc
